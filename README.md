@@ -153,3 +153,7 @@ python -m candle.stress_multichannel
 - [python gs_usb driver](https://github.com/jxltom/gs_usb)
 - [candleLight firmware](https://github.com/candle-usb/candleLight_fw)
 - [candle_api](https://github.com/BIRLab/candle_api)
+
+## See also
+
+- [candlekit-can](https://github.com/JohnatanLivingston/candlekit-can) - timing maths, serial addressing and candump/ASC logging on top of `gs_usb`; complements this driver rather than replacing it
